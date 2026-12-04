@@ -1,0 +1,48 @@
+Rank,Algorithm,Family,Train R2,Test R2,Test MAE,Test RMSE,CV R2,Seconds
+1,Polynomial SVR,SVR,0.98,0.9767,6.6982,9.3045,0.9763,0.1192
+2,Gaussian Process Regression,Other,0.9815,0.9761,6.7087,9.4254,0.976,0.7303
+3,Polynomial Regression,Linear,0.977,0.977,6.7114,9.2465,0.9755,0.0392
+4,Deep Neural Network (DNN),Neural networks,0.9863,0.9735,6.8744,9.9262,0.9719,0.4324
+5,Kernel SVR,SVR,0.9928,0.969,7.8527,10.7341,0.9665,0.061
+6,Extra Trees Regression,Trees,1.0,0.9764,6.3846,9.3664,0.9664,0.4217
+7,RBF SVR,SVR,0.9879,0.9676,7.8975,10.967,0.963,0.0697
+8,Stochastic Gradient Boosting,Boosting,0.9948,0.9693,7.4331,10.6766,0.963,0.3655
+9,HistGradientBoosting Regression,Trees,0.9872,0.9655,7.3999,11.3236,0.9628,0.2711
+10,Gradient Boosting Regression,Trees,0.9952,0.9666,7.495,11.1457,0.9624,0.3064
+11,Poisson Regression,Other,0.9648,0.9449,10.4738,14.3006,0.9601,0.0668
+12,Random Forest Regression,Trees,0.9944,0.9553,8.9372,12.8869,0.9592,0.7771
+13,Artificial Neural Network (ANN),Neural networks,0.9615,0.9661,8.2055,11.2137,0.9531,0.2688
+14,Tweedie Regression,Other,0.9583,0.9313,11.0336,15.9751,0.9522,0.0919
+15,Random Forest Quantile Regression,Trees,0.9764,0.9372,10.442,15.276,0.9503,0.9114
+16,Gamma Regression,Other,0.9439,0.9048,11.832,18.808,0.9346,0.0498
+17,Decision Tree Regression,Trees,0.9805,0.9084,12.5326,18.4448,0.9282,0.0475
+18,Radius Neighbors Regression,Neighbours,1.0,0.9386,11.5142,15.1064,0.9245,0.0509
+19,AdaBoost Regression,Boosting,0.9463,0.9307,12.3387,16.0426,0.922,0.482
+20,ARD Regression,Bayesian,0.9183,0.9332,12.5124,15.7577,0.9155,0.0331
+21,Lasso Lars Regression,Regularization,0.9183,0.933,12.5122,15.7808,0.9153,0.0716
+22,Lasso Regression (L1),Regularization,0.9182,0.9327,12.4952,15.8138,0.9152,0.1067
+23,Elastic Net Regression,Regularization,0.9177,0.932,12.4839,15.8921,0.9152,0.257
+24,Bayesian Ridge Regression,Regularization,0.9183,0.9329,12.5089,15.7845,0.9151,0.057
+25,Multiple Linear Regression,Linear,0.9183,0.9331,12.5233,15.7657,0.9151,0.0392
+26,Ordinary Least Squares (OLS),Linear,0.9183,0.9331,12.5233,15.7657,0.9151,0.0308
+27,LARS (Least Angle Regression),Regularization,0.9181,0.9325,12.4872,15.8287,0.9151,0.0849
+28,Ridge Regression (L2),Regularization,0.9183,0.933,12.5119,15.7786,0.915,0.0247
+29,K-Nearest Neighbors (KNN),Neighbours,0.9389,0.9292,11.6918,16.2134,0.9098,0.041
+30,Huber Regression,Other,0.9095,0.9246,12.1142,16.7403,0.9094,0.0927
+31,RANSAC Regression,Other,0.8905,0.9036,12.5593,18.9208,0.909,0.0627
+32,Orthogonal Matching Pursuit (OMP),Regularization,0.9112,0.923,13.2773,16.9137,0.9088,0.061
+33,Theil-Sen Regression,Other,0.908,0.9225,12.4431,16.9692,0.9088,0.1926
+34,Generalized Least Squares (GLS),Linear,0.907,0.9229,12.2047,16.9274,0.9061,0.147
+35,Weighted Least Squares (WLS),Linear,0.907,0.9229,12.2047,16.9274,0.9061,0.0274
+36,Quantile Regression,Other,0.9047,0.9197,12.1819,17.2733,0.902,0.1142
+37,Linear SVR,SVR,0.9044,0.9194,12.192,17.3037,0.9018,0.0618
+38,Stepwise Regression,Linear,0.9113,0.9249,13.3327,16.7059,0.9001,0.6161
+39,Partial Least Squares (PLS),Other,0.899,0.9116,14.2095,18.1171,0.8961,0.0355
+40,Principal Component Regression (PCR),Other,0.8195,0.8493,17.4499,23.6599,0.8205,0.0336
+41,Nonlinear Regression,Nonlinear,0.7991,0.8446,18.2588,24.0272,0.8013,0.0167
+42,Power Regression,Nonlinear,0.7963,0.8439,18.5232,24.0776,0.7997,0.0024
+43,Sigmoid Regression,Nonlinear,0.7985,0.8405,18.574,24.3381,0.7993,0.0097
+44,Isotonic Regression,Other,0.8146,0.8495,18.0332,23.6421,0.7954,0.0187
+45,Exponential Regression,Nonlinear,0.7893,0.8323,19.6153,24.9557,0.7915,0.0043
+46,Simple Linear Regression,Linear,0.7844,0.8334,19.2466,24.876,0.7888,0.1316
+47,Logarithmic Regression,Nonlinear,0.6961,0.7461,23.2408,30.7126,0.7009,0.0032

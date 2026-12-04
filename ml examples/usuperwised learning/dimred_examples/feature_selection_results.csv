@@ -1,0 +1,8 @@
+Method,Columns kept,kNN accuracy,Which
+"Variance Threshold (<0.01, raw units)",14,0.8889,"Length_mm, Width_mm, Area_mm2, Perimeter_mm, Weight_mg, Protein_pct, Starch_pct, Oil_pct, Fibre_pct, Ash_pct, Brightness, Yellowness, Batch_No, Sensor_Noise"
+Correlation Filter (drop near-copies),6,0.9133,"Length_mm, Protein_pct, Brightness, Batch_No, Sensor_Noise, Sensor_Offset"
+"SelectKBest, ANOVA F-test (4)",4,0.8467,"Protein_pct, Starch_pct, Oil_pct, Fibre_pct"
+"SelectKBest, Mutual Information (4)",4,0.8111,"Protein_pct, Starch_pct, Oil_pct, Fibre_pct"
+RFE with Logistic Regression (4),4,0.9244,"Perimeter_mm, Protein_pct, Starch_pct, Brightness"
+L1 / Lasso-style (Logistic L1),8,0.9222,"Length_mm, Width_mm, Area_mm2, Perimeter_mm, Protein_pct, Starch_pct, Brightness, Yellowness"
+Random Forest importance (top 4),4,0.9133,"Perimeter_mm, Protein_pct, Starch_pct, Brightness"

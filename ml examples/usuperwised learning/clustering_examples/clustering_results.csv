@@ -1,0 +1,14 @@
+Algorithm,Groups found,Noise points,Silhouette,Davies-Bouldin,ARI vs hidden groups,Note
+1. K-Means,4,0,0.5173,0.7214,0.9545,needs K
+2. K-Medoids,4,0,0.5173,0.7214,0.9545,needs K; centres are real customers
+3. Hierarchical (Ward tree),4,0,0.5156,0.7414,0.9543,tree cut into K groups
+4. Agglomerative,4,0,0.5156,0.7414,0.9543,bottom-up merging
+5. Divisive (Bisecting K-Means),4,0,0.3936,0.8473,0.7001,top-down: splits one cluster at a time; early splits cannot be undone
+6. DBSCAN,4,28,0.5669,0.6327,0.8902,"no K; eps=0.6, min_samples=6; -1 = noise"
+7. OPTICS,4,16,0.5556,0.6505,0.9556,no K; sensitive to min_samples and xi; -1 = noise
+8. Mean Shift,8,0,0.5196,0.4985,0.9797,no K; bandwidth 1.2; also makes tiny groups for unusual customers
+9. Gaussian Mixture (GMM),4,0,0.5165,0.7331,0.9536,needs K; gives probabilities
+10. Spectral,4,0,0.5185,0.7296,0.9533,needs K; graph of neighbours
+11. BIRCH,4,0,0.5156,0.7414,0.9543,needs K; built for very large data
+12. Affinity Propagation,4,0,0.5173,0.7214,0.9545,no K; picks example customers itself
+13. Fuzzy C-Means,4,0,0.5173,0.7214,0.9545,needs K; hard label = highest membership

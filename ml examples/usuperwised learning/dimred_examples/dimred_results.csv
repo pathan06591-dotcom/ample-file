@@ -1,0 +1,22 @@
+Rank,Algorithm,Family,kNN accuracy,Trustworthiness,Reconstruction R2,Seconds,Scored by
+1,LDA (supervised),Supervised,0.9311,0.8725,,0.1541,fold by fold
+2,Spectral Embedding,Manifold,0.9222,0.8555,,0.1249,embedding of all data
+3,Incremental PCA,Linear,0.9178,0.8981,0.7185,0.2224,fold by fold
+4,Kernel PCA (RBF),Kernel,0.9178,0.8539,0.6124,0.3904,fold by fold
+5,Sparse PCA,Linear,0.9156,0.8958,0.7163,1.5648,fold by fold
+6,Autoencoder,Neural network,0.9111,0.8891,0.6987,6.264,fold by fold
+7,t-SNE,Manifold,0.9111,0.9646,,3.9682,embedding of all data
+8,Isomap,Manifold,0.9111,0.8939,,0.6727,fold by fold
+9,FastICA (ICA),Linear,0.9111,0.8988,0.7189,0.1438,fold by fold
+10,MDS,Manifold,0.9089,0.872,,7.2544,embedding of all data
+11,PCA,Linear,0.9067,0.8992,0.7189,0.303,fold by fold
+12,Truncated SVD,Linear,0.9067,0.8992,0.7189,0.1677,fold by fold
+13,NCA (supervised),Supervised,0.9067,0.8682,,2.0565,fold by fold
+14,Modified LLE,Manifold,0.9067,0.8816,,6.6201,fold by fold
+15,Hessian LLE,Manifold,0.8956,0.8712,,1.4473,fold by fold
+16,LTSA,Manifold,0.8956,0.8712,,0.8078,fold by fold
+17,Factor Analysis,Linear,0.8711,0.8828,,0.4447,fold by fold
+18,NMF,Linear,0.8689,0.8808,0.6608,0.2257,fold by fold
+19,Gaussian Random Proj.,Random,0.8622,0.8622,0.3218,0.1426,fold by fold
+20,LLE,Manifold,0.8156,0.7593,,0.5455,fold by fold
+21,Sparse Random Proj.,Random,0.4289,0.6173,0.0881,0.1512,fold by fold
